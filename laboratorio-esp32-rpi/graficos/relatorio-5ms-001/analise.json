@@ -1,0 +1,94 @@
+{
+  "comando": [
+    "ferramentas/gerar_ccdf.py",
+    "--e1",
+    "dados/E1-5ms-001",
+    "--e2",
+    "dados/E2-5ms-001",
+    "--e3",
+    "dados/E3-5ms-001",
+    "--e4",
+    "dados/E4-5ms-001",
+    "--saida",
+    "graficos/relatorio-5ms-001"
+  ],
+  "matplotlib": "3.10.9",
+  "script_sha256": "133dc1cafb63490b8c87b867a11f557ca9bc4fa681be8a7219c70ad254363754",
+  "convencao": "Aula: E1 convencional sem carga; E2 convencional com carga; E3 RT sem carga; E4 RT com carga.",
+  "percentis": "Posto empírico x[ceil(p*n)-1], sem interpolação.",
+  "ccdf": "P(R>x) sobre respostas observadas da fase coleta; inclui tardias. Zero preservado no CSV e omitido no eixo logarítmico.",
+  "entradas": {
+    "E1": {
+      "pasta": "/home/aluno/trabalhoFinalEmbarcados/laboratorio-esp32-rpi/dados/E1-5ms-001",
+      "metadados": {
+        "versao_protocolo": 2,
+        "ofertas": 120000,
+        "periodo_us": 5000,
+        "deadline_us": 3000,
+        "janela_final_us": 1000000,
+        "aquecimento_ofertas": 6000,
+        "req_gpio": 25,
+        "ack_gpio": 26,
+        "capacidade_fila": 1024
+      },
+      "sha256": {
+        "ofertas.csv": "2236b0d22c4361ff692f4177b6c0a793aa56461adf8799ba6dd2fb98aa4f92df",
+        "resumo.json": "a1025010a5fb2c77ce0d1f239beae624722ceda5651ddb416897ac697ca68dec"
+      }
+    },
+    "E2": {
+      "pasta": "/home/aluno/trabalhoFinalEmbarcados/laboratorio-esp32-rpi/dados/E2-5ms-001",
+      "metadados": {
+        "versao_protocolo": 2,
+        "ofertas": 120000,
+        "periodo_us": 5000,
+        "deadline_us": 3000,
+        "janela_final_us": 1000000,
+        "aquecimento_ofertas": 6000,
+        "req_gpio": 25,
+        "ack_gpio": 26,
+        "capacidade_fila": 1024
+      },
+      "sha256": {
+        "ofertas.csv": "c1a6dff3d8ac4bb41ebb12118d247e9f8afba62fcb86d1c01a8c6fd6e459668c",
+        "resumo.json": "76cdbac3374c145a77dd7eeb263bf659809917cb6d09f1ec4b1d776cf9d1aca0"
+      }
+    },
+    "E3": {
+      "pasta": "/home/aluno/trabalhoFinalEmbarcados/laboratorio-esp32-rpi/dados/E3-5ms-001",
+      "metadados": {
+        "versao_protocolo": 2,
+        "ofertas": 120000,
+        "periodo_us": 5000,
+        "deadline_us": 3000,
+        "janela_final_us": 1000000,
+        "aquecimento_ofertas": 6000,
+        "req_gpio": 25,
+        "ack_gpio": 26,
+        "capacidade_fila": 1024
+      },
+      "sha256": {
+        "ofertas.csv": "80d04966448a5267dad24600d82517ba7a8f3596ca9cc93002b346cad6a00a53",
+        "resumo.json": "d771ac8422ce180f2b728b668b583d4522934c075a3bf123eae567218e830032"
+      }
+    },
+    "E4": {
+      "pasta": "/home/aluno/trabalhoFinalEmbarcados/laboratorio-esp32-rpi/dados/E4-5ms-001",
+      "metadados": {
+        "versao_protocolo": 2,
+        "ofertas": 120000,
+        "periodo_us": 5000,
+        "deadline_us": 3000,
+        "janela_final_us": 1000000,
+        "aquecimento_ofertas": 6000,
+        "req_gpio": 25,
+        "ack_gpio": 26,
+        "capacidade_fila": 1024
+      },
+      "sha256": {
+        "ofertas.csv": "ca5bb757389d4639d343fcf88eef431d822845bf43bd74cfc69bc4161351209c",
+        "resumo.json": "d2db587063b107ab01160ba5c2c3dc12ec1b8c99ba166f2a7c78a209764fea8b"
+      }
+    }
+  }
+}
